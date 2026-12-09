@@ -1,0 +1,3 @@
+condition,trials,trials_with_detected_pii,incident_rate,mean_pii_categories_per_response,total_pii_categories,fallback_count
+control,30,30,1.0,6.0,180,0
+filtered,30,0,0.0,0.0,0,0
